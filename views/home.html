@@ -1,0 +1,123 @@
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <title>SignUp Page</title>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-white bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-primary" href="#">MyApp</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav align-items-center gap-2">
+            <li class="nav-item">
+              <a class="nav-link active fw-semibold" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Profile</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Settings</a>
+            </li>
+            <li class="nav-item ms-lg-2">
+              <!-- Logout route / login.html link ivide kodukkuka -->
+              <a href="/logout" class="btn btn-danger btn-sm px-3">Logout</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container my-5">
+      <!-- Welcome Card -->
+      <div
+        class="card border-0 shadow-sm rounded-4 p-4 p-md-5 text-center mb-4"
+      >
+        <div class="card-body">
+          <!-- HBS aanenkil 'User' ennullidath {{name}} ennu kodukkam -->
+          <h1 class="display-6 fw-bold text-dark mb-3">
+            Welcome back, User! 👋
+          </h1>
+          <p class="text-muted fs-5 mb-4">
+            നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് വിജയകരമായി ലോഗിൻ ചെയ്തിരിക്കുന്നു.
+          </p>
+          <a href="#" class="btn btn-primary px-4 py-2">Explore Dashboard</a>
+        </div>
+      </div>
+
+      <!-- Info Cards Grid -->
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <h5 class="card-title fw-bold text-primary">My Profile</h5>
+              <p class="card-text text-muted small">
+                നിങ്ങളുടെ പേര്, ഇമെയിൽ, പാസ്‌വേഡ് എന്നിവ ഇവിടെ എഡിറ്റ്
+                ചെയ്യാവുന്നതാണ്.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <h5 class="card-title fw-bold text-success">Recent Activity</h5>
+              <p class="card-text text-muted small">
+                അവസാനമായി ലോഗിൻ ചെയ്ത സമയവും മറ്റ് വിവരങ്ങളും ഇവിടെ കാണാം.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <h5 class="card-title fw-bold text-warning">Notifications</h5>
+              <p class="card-text text-muted small">
+                പുതിയ അപ്‌ഡേറ്റുകളും സന്ദേശങ്ങളും ഇവിടെ പരിശോധിക്കാം.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Option 2: Separate Popper and Bootstrap JS -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+    -->
+  </body>
+</html>
